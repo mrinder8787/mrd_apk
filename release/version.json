@@ -1,14 +1,14 @@
 {
-  "latest_version": "1.0.17",
+  "latest_version": "1.0.19",
   "force_update": false,
   "release_notes": "Initial release",
   "bill_round_open_N":false,
    "bill_round_open_B":false,
-   "bill_round_N":"2026-4",
-   "bill_round_B":"B8-2026",
-  "bill_round_open_date_N":"2026-10-10",
-  "bill_round_close_date_N":"2026-11-30",
-  "bill_round_open_date_B":"2026-11-10",
-  "bill_round_close_date_B":"2026-11-30",
+   "bill_round_N":"2026-05",
+   "bill_round_B":"B9-2026",
+  "bill_round_open_date_N":"2026-12-07",
+  "bill_round_close_date_N":"2026-01-30",
+  "bill_round_open_date_B":"2026-12-07",
+  "bill_round_close_date_B":"2026-12-31",
   "apk_url": "https://github.com/mrinder8787/mrd_apk/releases/download/v1/app-release.apk"
 }
