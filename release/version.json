@@ -1,7 +1,7 @@
 {
   "latest_version": "1.0.22",
-  "force_update": false,
-  "release_notes": "Initial release",
+  "force_update": true,
+  "release_notes": "Fix OCR Reading issue",
   "bill_round_open_N":true,
    "bill_round_open_B":true,
    "bill_round_N":"2026-05",
