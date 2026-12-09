@@ -1,7 +1,7 @@
 {
   "latest_version": "1.0.22",
   "force_update": true,
-  "release_notes": "Fix OCR Reading issue",
+  "release_notes": "• Fixed meter OCR digit reading and review validation issues.\n• मीटर OCR रीडिंग और रिव्यू सेव करने की समस्या को ठीक किया गया है। कृपया नया वर्जन अपडेट करें।",
   "bill_round_open_N":true,
    "bill_round_open_B":true,
    "bill_round_N":"2026-05",
