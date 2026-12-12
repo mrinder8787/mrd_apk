@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.0.22",
+  "latest_version": "1.0.23",
   "force_update": true,
-  "release_notes": "• Fixed meter OCR digit reading and review validation issues.\n• मीटर OCR रीडिंग और रिव्यू सेव करने की समस्या को ठीक किया गया है। कृपया नया वर्जन अपडेट करें।",
+  "release_notes": "• Unlocked supervisor-rejected records for meter re-reading with improved bill round sync & validation.\n• Faster GPS location lock, scan stability, and low-accuracy GPS refresh option on review screen.\n• Added Developer Mode check and fixed startup security blocks so the app opens smoothly on all devices.\n• सुपरवाइजर द्वारा रिजेक्ट किए गए रिकॉर्ड्स की दोबारा मीटर रीडिंग, तेज GPS लोकेशन, और ऐप की स्थिरता में सुधार किया गया है। कृपया नया वर्जन अपडेट करें।",
   "bill_round_open_N":true,
    "bill_round_open_B":true,
    "bill_round_N":"2026-05",
